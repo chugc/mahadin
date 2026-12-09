@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="মাহাদীন">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f766e"/>
+      <stop offset="1" stop-color="#0b3b45"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#g)"/>
+  <circle cx="32" cy="23" r="5.2" fill="#f2b45c"/>
+  <g stroke="#f2b45c" stroke-width="2.4" stroke-linecap="round">
+    <path d="M32 14.5v2.2"/>
+    <path d="M41 18.6l-1.6 1.6"/>
+    <path d="M23 18.6l1.6 1.6"/>
+  </g>
+  <path d="M16 40c5.3-3.5 10.7-3.5 16 0 5.3-3.5 10.7-3.5 16 0" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M32 40v9" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/>
+</svg>
