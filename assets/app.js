@@ -78,6 +78,17 @@
     ict: { name: "তথ্য ও যোগাযোগ প্রযুক্তি", cls: "subject--ict" }
   };
 
+  /* Subject pages live in ./subjects/<slug>.html; routine keys are shorter. */
+  var SUBJECT_SLUGS = { bangla2: "bangla-2", english2: "english-2" };
+
+  function subjectUrl(subjectId) {
+    var slug = SUBJECT_SLUGS[subjectId] || subjectId;
+    var base = document.currentScript && document.currentScript.src
+      ? document.currentScript.src.replace(/assets\/app\.js.*$/, "")
+      : "";
+    return base + "subjects/" + slug + ".html";
+  }
+
   var ROUTINE = {
     periods: [
       { time: "৯:০০ – ৯:৪৫" },
@@ -252,7 +263,7 @@
           '<span class="period-num">' + padBn(index + 1) + "</span>" +
           '<span class="period-time">' + period.time + "</span>" +
         "</div>" +
-        "<h3>" + subject.name + "</h3>" +
+        '<h3><a href="' + subjectUrl(subjectId) + '">' + subject.name + "</a></h3>" +
         '<span class="period-tag">' + PERIOD_LABELS[index] + " ঘণ্টা</span>" +
       "</article>"
     );
@@ -265,7 +276,7 @@
     return (
       '<div class="hero-class">' +
         "<time>" + period.time + "</time>" +
-        "<strong>" + subject.name + "</strong>" +
+        '<strong><a href="' + subjectUrl(subjectId) + '">' + subject.name + "</a></strong>" +
       "</div>"
     );
   }
@@ -395,10 +406,10 @@
     var period = ROUTINE.periods[index];
     if (!subject || !period) return "";
     return (
-      '<div class="mobile-period ' + subject.cls + '">' +
-        '<div class="mtime">' + period.time + "<br>" + PERIOD_LABELS[index] + " ঘণ্টা</div>" +
-        '<div class="msub">' + subject.name + "</div>" +
-      "</div>"
+      '<a class="mobile-period ' + subject.cls + '" href="' + subjectUrl(subjectId) + '">' +
+        '<span class="mtime">' + period.time + "<br>" + PERIOD_LABELS[index] + " ঘণ্টা</span>" +
+        '<span class="msub">' + subject.name + "</span>" +
+      "</a>"
     );
   }
 
