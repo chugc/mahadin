@@ -68,26 +68,32 @@
   src: url("./fonts/hind-siliguri-latin-700-normal.woff2") format("woff2");
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
+
 @font-face {
   font-family: "Space Grotesk";
   font-style: normal;
   font-weight: 500;
   font-display: swap;
   src: url("./fonts/space-grotesk-latin-500-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
+
 @font-face {
   font-family: "Space Grotesk";
   font-style: normal;
   font-weight: 600;
   font-display: swap;
   src: url("./fonts/space-grotesk-latin-600-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
+
 @font-face {
   font-family: "Space Grotesk";
   font-style: normal;
   font-weight: 700;
   font-display: swap;
   src: url("./fonts/space-grotesk-latin-700-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
 /* ---------- Design tokens ---------- */
@@ -649,7 +655,7 @@ h4 {
   gap: 7px;
 }
 .hero-stat strong {
-  font-family: var(--font-display);
+  font-family: var(--font-bn);
   font-size: 1.25rem;
   font-weight: 700;
   color: var(--text);
@@ -764,7 +770,7 @@ h4 {
   backdrop-filter: blur(8px);
 }
 .hero-class time {
-  font-family: var(--font-display);
+  font-family: var(--font-bn);
   font-size: 0.72rem;
   color: rgba(255, 255, 255, 0.72);
   letter-spacing: 0.02em;
@@ -893,14 +899,14 @@ h4 {
   gap: 8px;
 }
 .period-num {
-  font-family: var(--font-display);
+  font-family: var(--font-bn);
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.08em;
   color: var(--subject-color, var(--primary));
 }
 .period-time {
-  font-family: var(--font-display);
+  font-family: var(--font-bn);
   font-size: 0.7rem;
   color: var(--muted);
   white-space: nowrap;
@@ -939,7 +945,7 @@ h4 {
 }
 .break-bar .break-time {
   margin-left: auto;
-  font-family: var(--font-display);
+  font-family: var(--font-bn);
   font-size: 0.72rem;
   color: var(--muted);
 }
@@ -1169,7 +1175,7 @@ h4 {
   right: 1%;
   top: 50%;
   transform: translateY(-50%);
-  font-family: var(--font-display);
+  font-family: var(--font-bn);
   font-size: clamp(9rem, 22vw, 20rem);
   font-weight: 700;
   line-height: 1;
@@ -1252,7 +1258,7 @@ h4 {
 }
 .filter-btn .count {
   margin-left: 4px;
-  font-family: var(--font-display);
+  font-family: var(--font-bn);
   font-size: 0.72rem;
   opacity: 0.75;
 }
@@ -1355,7 +1361,7 @@ h4 {
   gap: 8px;
 }
 .subject-stat strong {
-  font-family: var(--font-display);
+  font-family: var(--font-bn);
   font-size: 2.2rem;
   font-weight: 700;
   line-height: 1;
@@ -1538,14 +1544,14 @@ h4 {
 .routine-table tbody th .pnum {
   display: inline-block;
   min-width: 22px;
-  font-family: var(--font-display);
+  font-family: var(--font-bn);
   font-size: 0.7rem;
   color: var(--accent-2);
 }
 .routine-table tbody th .ptime {
   display: block;
   margin-top: 2px;
-  font-family: var(--font-display);
+  font-family: var(--font-bn);
   font-size: 0.66rem;
   font-weight: 500;
   color: var(--muted);
@@ -1661,7 +1667,7 @@ h4 {
   border: 1px solid var(--border);
 }
 .mobile-period .mtime {
-  font-family: var(--font-display);
+  font-family: var(--font-bn);
   font-size: 0.68rem;
   color: var(--muted);
   line-height: 1.4;
@@ -1786,7 +1792,7 @@ h4 {
 }
 .countdown .num {
   margin-top: 4px;
-  font-family: var(--font-display);
+  font-family: var(--font-bn);
   font-size: clamp(3rem, 7vw, 4.6rem);
   font-weight: 700;
   line-height: 1;
@@ -1857,7 +1863,7 @@ h4 {
 }
 .exam-date .d {
   display: block;
-  font-family: var(--font-display);
+  font-family: var(--font-bn);
   font-size: 1.9rem;
   font-weight: 700;
   color: var(--accent-2);
@@ -1870,7 +1876,7 @@ h4 {
 }
 .exam-date .y {
   display: block;
-  font-family: var(--font-display);
+  font-family: var(--font-bn);
   font-size: 0.66rem;
   color: var(--muted);
 }
@@ -1953,7 +1959,7 @@ h4 {
   border-radius: 10px;
   background: var(--primary-soft);
   color: var(--primary-strong);
-  font-family: var(--font-display);
+  font-family: var(--font-bn);
   font-size: 0.8rem;
   font-weight: 700;
 }
@@ -2133,7 +2139,7 @@ h4 {
 }
 .stat-card strong {
   display: block;
-  font-family: var(--font-display);
+  font-family: var(--font-bn);
   font-size: 1.55rem;
   font-weight: 700;
   line-height: 1.2;
@@ -2224,7 +2230,7 @@ h4 {
   box-shadow: 0 0 0 2px var(--accent);
 }
 .timeline-item .year {
-  font-family: var(--font-display);
+  font-family: var(--font-bn);
   font-size: 1.05rem;
   font-weight: 700;
   color: var(--primary-strong);
@@ -3130,7 +3136,7 @@ h4 {
   color: var(--text-2);
 }
 .tracker-summary-text strong {
-  font-family: var(--font-display);
+  font-family: var(--font-bn);
   font-size: 1.5rem;
   color: var(--primary-strong);
   margin-right: 4px;
@@ -3218,7 +3224,7 @@ h4 {
   transition: width 0.35s var(--ease);
 }
 .track-pct {
-  font-family: var(--font-display);
+  font-family: var(--font-bn);
   font-size: 0.82rem;
   font-weight: 600;
   color: var(--muted);
@@ -3271,7 +3277,7 @@ h4 {
 .track-num {
   flex: none;
   min-width: 22px;
-  font-family: var(--font-display);
+  font-family: var(--font-bn);
   font-size: 0.72rem;
   color: var(--muted);
   padding-top: 2px;
@@ -3332,7 +3338,7 @@ h4 {
 }
 .quiz-meter strong {
   color: var(--text);
-  font-family: var(--font-display);
+  font-family: var(--font-bn);
 }
 .quiz-meter .quiz-bar {
   flex: 1;
@@ -3546,7 +3552,7 @@ h4 {
 }
 .chapter-panel ol li::marker {
   color: var(--primary-strong);
-  font-family: var(--font-display);
+  font-family: var(--font-bn);
   font-size: 0.8em;
 }
 .chapter-panel li.sub {
@@ -3604,7 +3610,7 @@ h4 {
   color: var(--text);
 }
 .slot-list .slot-time {
-  font-family: var(--font-display);
+  font-family: var(--font-bn);
   font-size: 0.78rem;
   color: var(--muted);
   white-space: nowrap;
@@ -3625,7 +3631,7 @@ h4 {
   gap: 10px;
 }
 .exam-lines strong {
-  font-family: var(--font-display);
+  font-family: var(--font-bn);
   font-size: 0.84rem;
   color: var(--primary-strong);
   white-space: nowrap;
