@@ -1,0 +1,7 @@
+# Never upload development and repository files with the static assets.
+.git/
+.github/
+.ref/
+wrangler.jsonc
+.assetsignore
+README.md

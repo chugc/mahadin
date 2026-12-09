@@ -1,3 +1,7 @@
+# Cloudflare Workers build output
+.wrangler/
+dist/
+
 # Reference material (screenshots, source data) — not part of the published site
 .ref/
 

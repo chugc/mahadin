@@ -1,0 +1,11 @@
+{
+  // Cloudflare Workers serves this static site straight from the repository root.
+  // Deploy with: npx wrangler deploy
+  "name": "mahadin-study",
+  "compatibility_date": "2026-12-09",
+  "assets": {
+    "directory": "."
+  },
+  // Required by the Cloudflare Workers Builds preview command.
+  "previews": {}
+}
