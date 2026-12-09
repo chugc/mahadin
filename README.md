@@ -24,7 +24,7 @@
 - `assets/app.js` — থিম টগল, মোবাইল মেনু, আজকের ক্লাস, রুটিনের দিন-ট্যাব, বিষয়/পরীক্ষার ফিল্টার, কাউন্টডাউন ও প্রিন্ট।
 - `assets/tracker.js` — অধ্যায়ের টিক ও অগ্রগতি (localStorage key `mahadin-tracker`)।
 - `assets/practice.js` + `assets/mcq-data.js` — MCQ কুইজ ইঞ্জিন ও নির্বাচিত প্রশ্নের ডেটা।
-- ফন্ট লোকাল: `assets/fonts/`-এ Hind Siliguri (বাংলা) ও Space Grotesk (ল্যাটিন), WOFF2। ইন্টারনেট ছাড়াও লোড হবে।
+- ফন্ট লোকাল: `assets/fonts/`-এ Hind Siliguri (বাংলা), Space Grotesk (ল্যাটিন) ও বাংলা সংখ্যার জন্য Noto Sans Bengali-র ডিজিট-সাবসেট (`bangla-digits-*.woff2`, শুধু ০–৯), WOFF2। ইন্টারনেট ছাড়াও লোড হবে।
 - সম্পূর্ণ স্ট্যাটিক — Cloudflare Workers-এর static assets হিসেবে সার্ভ হয় (কোনো বিল্ড কমান্ড নেই)।
 
 ## লোকালি চালানো
