@@ -3731,3 +3731,30 @@ h4 {
   color: inherit;
   text-decoration: none;
 }
+
+/* ---------- Bangla numerals in small muted text ---------- */
+/* Hind Siliguri draws Bengali digits lighter than its letters, so at small
+   sizes "১" reads as a squiggle next to bold Bangla text. Give the numerals
+   in those spots the heavier weight so they sit evenly with the words. */
+.period-time,
+.slot-time,
+.track-meta,
+.date-pill,
+.exam-date,
+.countdown .num,
+.mobile-period .mtime,
+.routine-table tbody th .ptime,
+.chapter-group,
+.chip,
+.stat-card strong,
+.tracker-summary-text strong {
+  font-weight: 700;
+}
+.chapter-group {
+  letter-spacing: 0.02em;
+  font-size: 0.76rem;
+}
+.slot-list .slot-time {
+  font-size: 0.8rem;
+  color: var(--text-2);
+}
