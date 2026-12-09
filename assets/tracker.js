@@ -84,6 +84,13 @@
     if (labelEl) labelEl.textContent = bn(percent) + "%";
   }
 
+  /* The subject title inside <summary> is a link — don't toggle the panel. */
+  Array.prototype.forEach.call(document.querySelectorAll(".track-title a"), function (link) {
+    link.addEventListener("click", function (event) {
+      event.stopPropagation();
+    });
+  });
+
   boxes.forEach(function (box) {
     box.addEventListener("change", function () {
       var key = box.getAttribute("data-track");
