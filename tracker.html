@@ -1,0 +1,1508 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>অধ্যায় ট্র্যাকার — Mahadin Study</title>
+  <meta name="description" content="দ্বাদশ মানবিকের ২৩৪টি অধ্যায়ের অগ্রগতি টিক দিয়ে হিসাব রাখুন — ডেটা ব্রাউজারেই সেভ থাকে।">
+  <meta name="theme-color" content="#f6f2e9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0a1220" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mahadin Study">
+  <meta property="og:locale" content="bn_BD">
+  <meta property="og:title" content="অধ্যায় ট্র্যাকার — Mahadin Study">
+  <meta property="og:description" content="২৩৪টি অধ্যায়ের অগ্রগতি টিক দিয়ে হিসাব রাখুন।">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/style.css">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem("mahadin-theme");
+        var theme = stored === "dark" || stored === "light" ? stored : (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (error) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    })();
+  </script>
+    <script src="./assets/tracker.js" defer></script>
+  <script src="./assets/app.js" defer></script>
+</head>
+<body data-page="tracker">
+<a class="skip-link" href="#main">মূল কনটেন্টে যান</a>
+
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v18H6.5A2.5 2.5 0 0 0 4 23V5.5Z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></symbol>
+    <symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="3"/><path d="M9 4.5V3h6v1.5"/><path d="M9 12l2 2 4-4"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M10 21h4"/></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24"><path d="M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/><path d="M16 9h2a2 2 0 0 1 2 2v10"/><path d="M2 21h20"/><path d="M8 7h4M8 11h4M8 15h4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-coffee" viewBox="0 0 24 24"><path d="M4 8h12v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8Z"/><path d="M16 9h2a3 3 0 0 1 0 6h-2"/><path d="M7 3v2M11 3v2"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 5.5a3 3 0 0 1 0 5.8M18 14c2.2.7 3.5 2.8 3.5 5"/></symbol>
+    <symbol id="i-scales" viewBox="0 0 24 24"><path d="M12 3v18M7 21h10"/><path d="M5 7h14"/><path d="M5 7l-3 6a3 3 0 0 0 6 0L5 7ZM19 7l-3 6a3 3 0 0 0 6 0l-3-6Z"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="M3 21h18M5 21V10M19 21V10M3 10l9-6 9 6M8 21v-7M12 21v-7M16 21v-7"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.6 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.6-3.8-9S9.5 5.5 12 3Z"/></symbol>
+    <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3 2.5 20h19L12 3Z"/><path d="M12 9v5M12 17h.01"/></symbol>
+    <symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .8 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.4 1.9.7 2.9.8a2 2 0 0 1 1.7 1.9Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></symbol>
+    <symbol id="i-print" viewBox="0 0 24 24"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M6 14h12v7H6z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 3h7v7"/><path d="M10 14 21 3"/><path d="M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-graduation" viewBox="0 0 24 24"><path d="M2 9 12 4l10 5-10 5L2 9Z"/><path d="M6 11v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/><path d="M22 9v6"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M18.4 5.6l-2.8 2.8M8.4 15.6l-2.8 2.8"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html" aria-label="Mahadin Study — হোমপেজ">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" role="img" aria-hidden="true">
+            <defs>
+              <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#0f766e"/>
+                <stop offset="1" stop-color="#0b3b45"/>
+              </linearGradient>
+            </defs>
+            <rect width="48" height="48" rx="14" fill="url(#brandGrad)"/>
+            <path d="M12 30c4-2.6 8-2.6 12 0 4-2.6 8-2.6 12 0" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M24 30v6" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+            <circle cx="24" cy="17" r="4" fill="#f2b45c"/>
+            <path d="M24 10v2M31 13l-1.4 1.4M17 13l1.4 1.4" fill="none" stroke="#f2b45c" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text"><strong>Mahadin Study</strong><small>HSC ২০২৭ · মানবিক</small></span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="প্রধান মেনু">
+        <a href="./index.html">হোম</a>
+        <a href="./subjects.html">বিষয়</a>
+        <a href="./routine.html">রুটিন</a>
+        <a href="./exams.html">পরীক্ষা</a>
+        <a href="./notices.html">নোটিশ</a>
+        <a href="./about.html">কলেজ</a>
+        <a href="./tracker.html" aria-current="page">ট্র্যাকার</a>
+        <a href="./practice.html">MCQ</a>
+        <a href="./mahadin/">Mahadin</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="ডার্ক মোডে যান" aria-pressed="false">
+          <svg class="icon sun" aria-hidden="true"><use href="#i-sun"></use></svg>
+          <svg class="icon moon" aria-hidden="true"><use href="#i-moon"></use></svg>
+        </button>
+        <button class="menu-toggle" type="button" aria-label="মেনু খুলুন" aria-expanded="false" aria-controls="site-nav">
+          <svg class="icon open" aria-hidden="true"><use href="#i-menu"></use></svg>
+          <svg class="icon close" aria-hidden="true"><use href="#i-x"></use></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero" data-watermark="✓">
+      <div class="container">
+        <p class="eyebrow">অধ্যায় ট্র্যাকার</p>
+        <h1>কতটা শেষ, কতটা বাকি</h1>
+        <p class="lead">প্রতিটি অধ্যায় পড়া শেষ হলে টিক দিন। অগ্রগতি আপনার ব্রাউজারেই সেভ থাকে — লগইন লাগে না।</p>
+        <div class="page-meta">
+          <span class="meta-chip meta-chip--strong">মোট <span id="tracker-total">২৩৪</span>টি অধ্যায়</span>
+          <span class="meta-chip"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> শেষ <span id="tracker-done">০</span>টি</span>
+          <span class="meta-chip"><svg class="icon" aria-hidden="true"><use href="#i-chart"></use></svg> <span id="tracker-pct">০%</span> সম্পন্ন</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="tracker-summary reveal">
+          <div class="tracker-summary-head">
+            <div>
+              <p class="eyebrow">সামগ্রিক অগ্রগতি</p>
+              <p class="tracker-summary-text"><strong id="tracker-pct-label">০%</strong> সম্পন্ন — বাকিটা আজ থেকেই শুরু করুন।</p>
+            </div>
+            <button class="btn btn--ghost btn--sm" type="button" id="tracker-reset">
+              <svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg>
+              সব টিক মুছুন
+            </button>
+          </div>
+          <div class="tracker-bar" role="img" aria-label="সামগ্রিক অগ্রগতি"><span class="tracker-fill" id="tracker-fill"></span></div>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="বিষয় ফিল্টার">
+          <button class="filter-btn" type="button" data-tracker-filter="all" aria-pressed="true">সব বিষয়</button>
+          <button class="filter-btn" type="button" data-tracker-filter="humanities" aria-pressed="false">মানবিক</button>
+          <button class="filter-btn" type="button" data-tracker-filter="common" aria-pressed="false">সাধারণ</button>
+        </div>
+
+        <div class="tracker-list">
+        <details class="track-subject reveal" data-subject="sociology" data-group="humanities">
+          <summary>
+            <span class="track-icon"><svg class="icon" aria-hidden="true"><use href="#i-users"></use></svg></span>
+            <span class="track-title">
+              <strong>সমাজবিজ্ঞান</strong>
+              <span class="track-meta"><span data-done="sociology">০</span> / ২১ অধ্যায় শেষ</span>
+            </span>
+            <span class="track-bar" role="img" aria-label="অগ্রগতি"><span class="track-fill" data-fill="sociology"></span></span>
+            <span class="track-pct" data-pct="sociology">০%</span>
+            <svg class="icon chev" aria-hidden="true"><use href="#i-chevron"></use></svg>
+          </summary>
+          <div class="track-list">
+            <label class="track-item">
+              <input type="checkbox" data-track="sociology:1">
+              <span class="track-num">১</span>
+              <span class="track-name">সমাজবিজ্ঞানের উৎপত্তি ও বিকাশ</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="sociology:2">
+              <span class="track-num">২</span>
+              <span class="track-name">সমাজবিজ্ঞানের বৈজ্ঞানিক মর্যাদা</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="sociology:3">
+              <span class="track-num">৩</span>
+              <span class="track-name">সমাজবিজ্ঞানীদের মতবাদ ও অবদান</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="sociology:4">
+              <span class="track-num">৪</span>
+              <span class="track-name">সমাজবিজ্ঞানের মৌল প্রত্যয়</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="sociology:5">
+              <span class="track-num">৫</span>
+              <span class="track-name">সামাজিক প্রতিষ্ঠান</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="sociology:6">
+              <span class="track-num">৬</span>
+              <span class="track-name">সমাজজীবনে প্রভাব বিস্তারকারী উপাদান</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="sociology:7">
+              <span class="track-num">৭</span>
+              <span class="track-name">সামাজিকীকরণ প্রক্রিয়া</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="sociology:8">
+              <span class="track-num">৮</span>
+              <span class="track-name">সামাজিক স্তরবিন্যাস ও অসমতা</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="sociology:9">
+              <span class="track-num">৯</span>
+              <span class="track-name">সামাজিক ব্যবস্থা</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="sociology:10">
+              <span class="track-num">১০</span>
+              <span class="track-name">বিচ্যুতিমূলক আচরণ এবং অপরাধ</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="sociology:11">
+              <span class="track-num">১১</span>
+              <span class="track-name">সামাজিক পরিবর্তন</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="sociology:12">
+              <span class="track-num">১২</span>
+              <span class="track-name">২য় পত্র: বাংলাদেশে সমাজবিজ্ঞান চর্চার বিকাশ</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="sociology:13">
+              <span class="track-num">১৩</span>
+              <span class="track-name">২য় পত্র: বাংলাদেশের সমাজ ও সংস্কৃতি</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="sociology:14">
+              <span class="track-num">১৪</span>
+              <span class="track-name">২য় পত্র: প্রত্নতত্ত্বের ভিত্তিতে বাংলাদেশের সমাজ ও সভ্যতা</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="sociology:15">
+              <span class="track-num">১৫</span>
+              <span class="track-name">২য় পত্র: বাংলাদেশের নৃগোষ্ঠীর জীবনধারা</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="sociology:16">
+              <span class="track-num">১৬</span>
+              <span class="track-name">২য় পত্র: বাংলাদেশের অভ্যুদয়ের সামাজিক প্রেক্ষাপট</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="sociology:17">
+              <span class="track-num">১৭</span>
+              <span class="track-name">২য় পত্র: বাংলাদেশের গ্রামীণ ও শহুরে সমাজ</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="sociology:18">
+              <span class="track-num">১৮</span>
+              <span class="track-name">২য় পত্র: বাংলাদেশে বিবাহ, পরিবার ও জ্ঞাতি সম্পর্ক</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="sociology:19">
+              <span class="track-num">১৯</span>
+              <span class="track-name">২য় পত্র: বাংলাদেশের সামাজিক পরিবর্তন</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="sociology:20">
+              <span class="track-num">২০</span>
+              <span class="track-name">২য় পত্র: বাংলাদেশের সামাজিক সমস্যা ও প্রতিকারের উপায়</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="sociology:21">
+              <span class="track-num">২১</span>
+              <span class="track-name">২য় পত্র: বাংলাদেশের সামাজিক উন্নয়ন</span>
+            </label>
+          </div>
+        </details>
+        <details class="track-subject reveal" data-subject="civics" data-group="humanities">
+          <summary>
+            <span class="track-icon"><svg class="icon" aria-hidden="true"><use href="#i-scales"></use></svg></span>
+            <span class="track-title">
+              <strong>পৌরনীতি</strong>
+              <span class="track-meta"><span data-done="civics">০</span> / ২০ অধ্যায় শেষ</span>
+            </span>
+            <span class="track-bar" role="img" aria-label="অগ্রগতি"><span class="track-fill" data-fill="civics"></span></span>
+            <span class="track-pct" data-pct="civics">০%</span>
+            <svg class="icon chev" aria-hidden="true"><use href="#i-chevron"></use></svg>
+          </summary>
+          <div class="track-list">
+            <label class="track-item">
+              <input type="checkbox" data-track="civics:1">
+              <span class="track-num">১</span>
+              <span class="track-name">পৌরনীতি ও সুশাসন পরিচিতি</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="civics:2">
+              <span class="track-num">২</span>
+              <span class="track-name">সুশাসন</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="civics:3">
+              <span class="track-num">৩</span>
+              <span class="track-name">মূল্যবোধ, আইন, স্বাধীনতা ও সাম্য</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="civics:4">
+              <span class="track-num">৪</span>
+              <span class="track-name">ই-গভর্ন্যান্স ও সুশাসন</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="civics:5">
+              <span class="track-num">৫</span>
+              <span class="track-name">নাগরিক অধিকার ও কর্তব্য এবং মানবাধিকার</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="civics:6">
+              <span class="track-num">৬</span>
+              <span class="track-name">রাজনৈতিক দল, নেতৃত্ব ও সুশাসন</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="civics:7">
+              <span class="track-num">৭</span>
+              <span class="track-name">সরকার কাঠামো ও সরকারের অঙ্গসমূহ</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="civics:8">
+              <span class="track-num">৮</span>
+              <span class="track-name">জনমত ও রাজনৈতিক সংস্কৃতি</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="civics:9">
+              <span class="track-num">৯</span>
+              <span class="track-name">জনসেবা ও আমলাতন্ত্র</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="civics:10">
+              <span class="track-num">১০</span>
+              <span class="track-name">দেশপ্রেম ও জাতীয়তা</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="civics:11">
+              <span class="track-num">১১</span>
+              <span class="track-name">২য় পত্র: ব্রিটিশ ভারতে প্রতিনিধিত্বশীল সরকারের বিকাশ</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="civics:12">
+              <span class="track-num">১২</span>
+              <span class="track-name">২য় পত্র: পাকিস্তান থেকে বাংলাদেশ (১৯৪৭-১৯৭১)</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="civics:13">
+              <span class="track-num">১৩</span>
+              <span class="track-name">২য় পত্র: রাজনৈতিক ব্যক্তিত্ব: বাংলাদেশের স্বাধীনতা লাভ</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="civics:14">
+              <span class="track-num">১৪</span>
+              <span class="track-name">২য় পত্র: বাংলাদেশের সংবিধান</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="civics:15">
+              <span class="track-num">১৫</span>
+              <span class="track-name">২য় পত্র: বাংলাদেশের সরকার ও প্রশাসনিক কাঠামো</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="civics:16">
+              <span class="track-num">১৬</span>
+              <span class="track-name">২য় পত্র: স্থানীয় শাসন</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="civics:17">
+              <span class="track-num">১৭</span>
+              <span class="track-name">২য় পত্র: সাংবিধানিক প্রতিষ্ঠান</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="civics:18">
+              <span class="track-num">১৮</span>
+              <span class="track-name">২য় পত্র: বাংলাদেশের নির্বাচন ব্যবস্থা</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="civics:19">
+              <span class="track-num">১৯</span>
+              <span class="track-name">২য় পত্র: বাংলাদেশের বৈদেশিক নীতি</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="civics:20">
+              <span class="track-num">২০</span>
+              <span class="track-name">২য় পত্র: নাগরিক সমস্যা ও আমাদের করণীয়</span>
+            </label>
+          </div>
+        </details>
+        <details class="track-subject reveal" data-subject="economics" data-group="humanities">
+          <summary>
+            <span class="track-icon"><svg class="icon" aria-hidden="true"><use href="#i-chart"></use></svg></span>
+            <span class="track-title">
+              <strong>অর্থনীতি</strong>
+              <span class="track-meta"><span data-done="economics">০</span> / ২০ অধ্যায় শেষ</span>
+            </span>
+            <span class="track-bar" role="img" aria-label="অগ্রগতি"><span class="track-fill" data-fill="economics"></span></span>
+            <span class="track-pct" data-pct="economics">০%</span>
+            <svg class="icon chev" aria-hidden="true"><use href="#i-chevron"></use></svg>
+          </summary>
+          <div class="track-list">
+            <label class="track-item">
+              <input type="checkbox" data-track="economics:1">
+              <span class="track-num">১</span>
+              <span class="track-name">মৌলিক অর্থনৈতিক সমস্যা এবং এর সমাধান</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="economics:2">
+              <span class="track-num">২</span>
+              <span class="track-name">ভোক্তা ও উৎপাদকের আচরণ</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="economics:3">
+              <span class="track-num">৩</span>
+              <span class="track-name">উৎপাদন, উৎপাদন ব্যয় ও আয়</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="economics:4">
+              <span class="track-num">৪</span>
+              <span class="track-name">বাজার</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="economics:5">
+              <span class="track-num">৫</span>
+              <span class="track-name">শ্রমবাজার</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="economics:6">
+              <span class="track-num">৬</span>
+              <span class="track-name">মূলধন</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="economics:7">
+              <span class="track-num">৭</span>
+              <span class="track-name">সংগঠন</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="economics:8">
+              <span class="track-num">৮</span>
+              <span class="track-name">খাজনা</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="economics:9">
+              <span class="track-num">৯</span>
+              <span class="track-name">সামগ্রিক আয় ও ব্যয়</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="economics:10">
+              <span class="track-num">১০</span>
+              <span class="track-name">মুদ্রা ও ব্যাংক</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="economics:11">
+              <span class="track-num">১১</span>
+              <span class="track-name">২য় পত্র: বাংলাদেশ অর্থনীতির পরিচয়</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="economics:12">
+              <span class="track-num">১২</span>
+              <span class="track-name">২য় পত্র: বাংলাদেশের কৃষি</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="economics:13">
+              <span class="track-num">১৩</span>
+              <span class="track-name">২য় পত্র: বাংলাদেশের শিল্প</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="economics:14">
+              <span class="track-num">১৪</span>
+              <span class="track-name">২য় পত্র: জনসংখ্যা, মানবসম্পদ এবং আত্মকর্মসংস্থান</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="economics:15">
+              <span class="track-num">১৫</span>
+              <span class="track-name">২য় পত্র: খাদ্য নিরাপত্তা</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="economics:16">
+              <span class="track-num">১৬</span>
+              <span class="track-name">২য় পত্র: অর্থায়ন</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="economics:17">
+              <span class="track-num">১৭</span>
+              <span class="track-name">২য় পত্র: মুদ্রাস্ফীতি</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="economics:18">
+              <span class="track-num">১৮</span>
+              <span class="track-name">২য় পত্র: আন্তর্জাতিক বাণিজ্য</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="economics:19">
+              <span class="track-num">১৯</span>
+              <span class="track-name">২য় পত্র: সরকারি অর্থব্যবস্থা</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="economics:20">
+              <span class="track-num">২০</span>
+              <span class="track-name">২য় পত্র: উন্নয়ন পরিকল্পনা</span>
+            </label>
+          </div>
+        </details>
+        <details class="track-subject reveal" data-subject="history" data-group="humanities">
+          <summary>
+            <span class="track-icon"><svg class="icon" aria-hidden="true"><use href="#i-landmark"></use></svg></span>
+            <span class="track-title">
+              <strong>ইতিহাস</strong>
+              <span class="track-meta"><span data-done="history">০</span> / ১৪ অধ্যায় শেষ</span>
+            </span>
+            <span class="track-bar" role="img" aria-label="অগ্রগতি"><span class="track-fill" data-fill="history"></span></span>
+            <span class="track-pct" data-pct="history">০%</span>
+            <svg class="icon chev" aria-hidden="true"><use href="#i-chevron"></use></svg>
+          </summary>
+          <div class="track-list">
+            <label class="track-item">
+              <input type="checkbox" data-track="history:1">
+              <span class="track-num">১</span>
+              <span class="track-name">ভারতবর্ষে ইউরোপীয়দের আগমন: ইংরেজ আধিপত্য প্রতিষ্ঠা</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="history:2">
+              <span class="track-num">২</span>
+              <span class="track-name">ইংরেজ ঔপনিবেশিক শাসন: কোম্পানি আমল</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="history:3">
+              <span class="track-num">৩</span>
+              <span class="track-name">ইংরেজ ঔপনিবেশিক শাসন: ব্রিটিশ আমল</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="history:4">
+              <span class="track-num">৪</span>
+              <span class="track-name">পাকিস্তান আমলে বাংলা: ভাষা আন্দোলন ও এর গতিপ্রকৃতি</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="history:5">
+              <span class="track-num">৫</span>
+              <span class="track-name">পূর্ব বাংলার স্বায়ত্তশাসন ও স্বাধিকার আন্দোলন</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="history:6">
+              <span class="track-num">৬</span>
+              <span class="track-name">মহান মুক্তিযুদ্ধ ও স্বাধীন বাংলাদেশের অভ্যুদয়</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="history:7">
+              <span class="track-num">৭</span>
+              <span class="track-name">স্বাধীন বাংলাদেশে বঙ্গবন্ধু শেখ মুজিবুর রহমানের শাসনকাল (১৯৭২-১৯৭৫)</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="history:8">
+              <span class="track-num">৮</span>
+              <span class="track-name">২য় পত্র: শিল্পবিপ্লব</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="history:9">
+              <span class="track-num">৯</span>
+              <span class="track-name">২য় পত্র: ফরাসি বিপ্লব</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="history:10">
+              <span class="track-num">১০</span>
+              <span class="track-name">২য় পত্র: প্রথম বিশ্বযুদ্ধ ও ভার্সাই সন্ধি</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="history:11">
+              <span class="track-num">১১</span>
+              <span class="track-name">২য় পত্র: বলশেভিক বিপ্লব</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="history:12">
+              <span class="track-num">১২</span>
+              <span class="track-name">২য় পত্র: হিটলার ও মুসোলিনির উত্থান এবং দ্বিতীয় বিশ্বযুদ্ধ</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="history:13">
+              <span class="track-num">১৩</span>
+              <span class="track-name">২য় পত্র: জাতিসংঘ ও বিশ্বশান্তি</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="history:14">
+              <span class="track-num">১৪</span>
+              <span class="track-name">২য় পত্র: স্নায়ুযুদ্ধ</span>
+            </label>
+          </div>
+        </details>
+        <details class="track-subject reveal" data-subject="bangla" data-group="common">
+          <summary>
+            <span class="track-icon"><svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg></span>
+            <span class="track-title">
+              <strong>বাংলা ১ম পত্র</strong>
+              <span class="track-meta"><span data-done="bangla">০</span> / ২৬ অধ্যায় শেষ</span>
+            </span>
+            <span class="track-bar" role="img" aria-label="অগ্রগতি"><span class="track-fill" data-fill="bangla"></span></span>
+            <span class="track-pct" data-pct="bangla">০%</span>
+            <svg class="icon chev" aria-hidden="true"><use href="#i-chevron"></use></svg>
+          </summary>
+          <div class="track-list">
+            <label class="track-item">
+              <input type="checkbox" data-track="bangla:1">
+              <span class="track-num">১</span>
+              <span class="track-name">অপরিচিতা</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="bangla:2">
+              <span class="track-num">২</span>
+              <span class="track-name">বিলাসী</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="bangla:3">
+              <span class="track-num">৩</span>
+              <span class="track-name">মাসি-পিসি</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="bangla:4">
+              <span class="track-num">৪</span>
+              <span class="track-name">রেইনকোট</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="bangla:5">
+              <span class="track-num">৫</span>
+              <span class="track-name">সোনার তরী</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="bangla:6">
+              <span class="track-num">৬</span>
+              <span class="track-name">বিদ্রোহী</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="bangla:7">
+              <span class="track-num">৭</span>
+              <span class="track-name">তাহারেই পড়ে মনে</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="bangla:8">
+              <span class="track-num">৮</span>
+              <span class="track-name">আঠারো বছর বয়স</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="bangla:9">
+              <span class="track-num">৯</span>
+              <span class="track-name">লালসালু</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="bangla:10">
+              <span class="track-num">১০</span>
+              <span class="track-name">বাঙ্গালার নব্য লেখকদিগের প্রতি নিবেদন</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="bangla:11">
+              <span class="track-num">১১</span>
+              <span class="track-name">সাহিত্যে খেলা</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="bangla:12">
+              <span class="track-num">১২</span>
+              <span class="track-name">অর্ধাঙ্গী</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="bangla:13">
+              <span class="track-num">১৩</span>
+              <span class="track-name">যৌবনের গান</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="bangla:14">
+              <span class="track-num">১৪</span>
+              <span class="track-name">জীবন ও বৃক্ষ</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="bangla:15">
+              <span class="track-num">১৫</span>
+              <span class="track-name">গন্তব্য কাবুল</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="bangla:16">
+              <span class="track-num">১৬</span>
+              <span class="track-name">কপিলদাস মুর্মুর শেষ কাজ</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="bangla:17">
+              <span class="track-num">১৭</span>
+              <span class="track-name">নেকলেস</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="bangla:18">
+              <span class="track-num">১৮</span>
+              <span class="track-name">ঋতু বর্ণন</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="bangla:19">
+              <span class="track-num">১৯</span>
+              <span class="track-name">বিভীষণের প্রতি মেঘনাদ</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="bangla:20">
+              <span class="track-num">২০</span>
+              <span class="track-name">সুচেতনা</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="bangla:21">
+              <span class="track-num">২১</span>
+              <span class="track-name">প্রতিদান</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="bangla:22">
+              <span class="track-num">২২</span>
+              <span class="track-name">পদ্মা</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="bangla:23">
+              <span class="track-num">২৩</span>
+              <span class="track-name">ফেব্রুয়ারি ১৯৬৯</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="bangla:24">
+              <span class="track-num">২৪</span>
+              <span class="track-name">আমি কিংবদন্তির কথা বলছি</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="bangla:25">
+              <span class="track-num">২৫</span>
+              <span class="track-name">প্রত্যাবর্তনের লজ্জা</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="bangla:26">
+              <span class="track-num">২৬</span>
+              <span class="track-name">সিরাজউদ্দৌলা</span>
+            </label>
+          </div>
+        </details>
+        <details class="track-subject reveal" data-subject="bangla-2" data-group="common">
+          <summary>
+            <span class="track-icon"><svg class="icon" aria-hidden="true"><use href="#i-pen"></use></svg></span>
+            <span class="track-title">
+              <strong>বাংলা ২য় পত্র</strong>
+              <span class="track-meta"><span data-done="bangla-2">০</span> / ৯ অধ্যায় শেষ</span>
+            </span>
+            <span class="track-bar" role="img" aria-label="অগ্রগতি"><span class="track-fill" data-fill="bangla-2"></span></span>
+            <span class="track-pct" data-pct="bangla-2">০%</span>
+            <svg class="icon chev" aria-hidden="true"><use href="#i-chevron"></use></svg>
+          </summary>
+          <div class="track-list">
+            <label class="track-item">
+              <input type="checkbox" data-track="bangla-2:1">
+              <span class="track-num">১</span>
+              <span class="track-name">১ম অধ্যায়: বাংলা উচ্চারণের নিয়ম</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="bangla-2:2">
+              <span class="track-num">২</span>
+              <span class="track-name">২য় অধ্যায়: বাংলা বানানের নিয়ম</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="bangla-2:3">
+              <span class="track-num">৩</span>
+              <span class="track-name">৩য় অধ্যায়: বাংলা ভাষার ব্যাকরণিক শব্দশ্রেণি</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="bangla-2:4">
+              <span class="track-num">৪</span>
+              <span class="track-name">৪র্থ অধ্যায়: বাংলা শব্দ গঠন (উপসর্গ, প্রত্যয় ও সমাস)</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="bangla-2:5">
+              <span class="track-num">৫</span>
+              <span class="track-name">৫ম অধ্যায়: বাক্যতত্ত্ব</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="bangla-2:6">
+              <span class="track-num">৬</span>
+              <span class="track-name">৬ষ্ঠ অধ্যায়: বাংলা ভাষার অপপ্রয়োগ ও শুদ্ধ প্রয়োগ</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="bangla-2:7">
+              <span class="track-num">৭</span>
+              <span class="track-name">৭ম অধ্যায় (ক): পারিভাষিক শব্দ</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="bangla-2:8">
+              <span class="track-num">৮</span>
+              <span class="track-name">৭ম অধ্যায় (খ): অনুবাদ</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="bangla-2:9">
+              <span class="track-num">৯</span>
+              <span class="track-name">নির্মিতির সূচি: চিঠিপত্র লিখন</span>
+            </label>
+          </div>
+        </details>
+        <details class="track-subject reveal" data-subject="english" data-group="common">
+          <summary>
+            <span class="track-icon"><svg class="icon" aria-hidden="true"><use href="#i-globe"></use></svg></span>
+            <span class="track-title">
+              <strong>English 1st Paper</strong>
+              <span class="track-meta"><span data-done="english">০</span> / ১০ অধ্যায় শেষ</span>
+            </span>
+            <span class="track-bar" role="img" aria-label="অগ্রগতি"><span class="track-fill" data-fill="english"></span></span>
+            <span class="track-pct" data-pct="english">০%</span>
+            <svg class="icon chev" aria-hidden="true"><use href="#i-chevron"></use></svg>
+          </summary>
+          <div class="track-list">
+            <label class="track-item">
+              <input type="checkbox" data-track="english:1">
+              <span class="track-num">১</span>
+              <span class="track-name">Nelson Mandela, from Apartheid Fighter to President</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english:2">
+              <span class="track-num">২</span>
+              <span class="track-name">I Have a Dream</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english:3">
+              <span class="track-num">৩</span>
+              <span class="track-name">The Storm and Stress of Adolescence</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english:4">
+              <span class="track-num">৪</span>
+              <span class="track-name">The Poison Tree</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english:5">
+              <span class="track-num">৫</span>
+              <span class="track-name">The Beggar</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english:6">
+              <span class="track-num">৬</span>
+              <span class="track-name">Adolescence</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english:7">
+              <span class="track-num">৭</span>
+              <span class="track-name">The Silk Road</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english:8">
+              <span class="track-num">৮</span>
+              <span class="track-name">The Unforgettable History</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english:9">
+              <span class="track-num">৯</span>
+              <span class="track-name">The Valley of Death</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english:10">
+              <span class="track-num">১০</span>
+              <span class="track-name">The Excluded</span>
+            </label>
+          </div>
+        </details>
+        <details class="track-subject reveal" data-subject="english-2" data-group="common">
+          <summary>
+            <span class="track-icon"><svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg></span>
+            <span class="track-title">
+              <strong>English 2nd Paper</strong>
+              <span class="track-meta"><span data-done="english-2">০</span> / ১০৮ অধ্যায় শেষ</span>
+            </span>
+            <span class="track-bar" role="img" aria-label="অগ্রগতি"><span class="track-fill" data-fill="english-2"></span></span>
+            <span class="track-pct" data-pct="english-2">০%</span>
+            <svg class="icon chev" aria-hidden="true"><use href="#i-chevron"></use></svg>
+          </summary>
+          <div class="track-list">
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:1">
+              <span class="track-num">১</span>
+              <span class="track-name">লেসন ০১: Parts of Speech</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:2">
+              <span class="track-num">২</span>
+              <span class="track-name">লেসন ০২: Noun</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:3">
+              <span class="track-num">৩</span>
+              <span class="track-name">লেসন ০৩: Pronoun</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:4">
+              <span class="track-num">৪</span>
+              <span class="track-name">লেসন ০৪: Adjective</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:5">
+              <span class="track-num">৫</span>
+              <span class="track-name">লেসন ০৫: Verb</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:6">
+              <span class="track-num">৬</span>
+              <span class="track-name">লেসন ০৬: Conjugation of Verb</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:7">
+              <span class="track-num">৭</span>
+              <span class="track-name">লেসন ০৭: Adverb</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:8">
+              <span class="track-num">৮</span>
+              <span class="track-name">লেসন ০৮: Preposition</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:9">
+              <span class="track-num">৯</span>
+              <span class="track-name">লেসন ০৯: Conjunction</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:10">
+              <span class="track-num">১০</span>
+              <span class="track-name">লেসন ১০: Interjection</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:11">
+              <span class="track-num">১১</span>
+              <span class="track-name">লেসন ১১: Tense</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:12">
+              <span class="track-num">১২</span>
+              <span class="track-name">লেসন ১২: Sentence According to Meaning</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:13">
+              <span class="track-num">১৩</span>
+              <span class="track-name">লেসন ১৩: Conversion of Sentence</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:14">
+              <span class="track-num">১৪</span>
+              <span class="track-name">লেসন ১৪: Sentence According to Structure</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:15">
+              <span class="track-num">১৫</span>
+              <span class="track-name">লেসন ১৫: Phrase</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:16">
+              <span class="track-num">১৬</span>
+              <span class="track-name">লেসন ১৬: Clause</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:17">
+              <span class="track-num">১৭</span>
+              <span class="track-name">১. আর্টিকেল (Article)</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:18">
+              <span class="track-num">১৮</span>
+              <span class="track-name">— Testing Items (General Board Questions)</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:19">
+              <span class="track-num">১৯</span>
+              <span class="track-name">— Solution</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:20">
+              <span class="track-num">২০</span>
+              <span class="track-name">২. প্রেপজিশন (Preposition)</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:21">
+              <span class="track-num">২১</span>
+              <span class="track-name">— Testing Items (General Board Questions)</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:22">
+              <span class="track-num">২২</span>
+              <span class="track-name">— Solution</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:23">
+              <span class="track-num">২৩</span>
+              <span class="track-name">৩. স্পেশাল ক্লুস (Special Clues)</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:24">
+              <span class="track-num">২৪</span>
+              <span class="track-name">— Testing Items (General Board Questions)</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:25">
+              <span class="track-num">২৫</span>
+              <span class="track-name">— Solution</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:26">
+              <span class="track-num">২৬</span>
+              <span class="track-name">ফরমাল লেটার</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:27">
+              <span class="track-num">২৭</span>
+              <span class="track-name">— Applications</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:28">
+              <span class="track-num">২৮</span>
+              <span class="track-name">— Letters to the Editor</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:29">
+              <span class="track-num">২৯</span>
+              <span class="track-name">— Complaint Letters</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:30">
+              <span class="track-num">৩০</span>
+              <span class="track-name">— Purchase Orders</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:31">
+              <span class="track-num">৩১</span>
+              <span class="track-name">— E-Mails</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:32">
+              <span class="track-num">৩২</span>
+              <span class="track-name">— Job Application (CV Writing)</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:33">
+              <span class="track-num">৩৩</span>
+              <span class="track-name">Acute Food Adulteration in Dhaka</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:34">
+              <span class="track-num">৩৪</span>
+              <span class="track-name">Devastating Consequences of Drug Addiction</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:35">
+              <span class="track-num">৩৫</span>
+              <span class="track-name">Frequent Load Shedding: City Dwellers at a Stake</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:36">
+              <span class="track-num">৩৬</span>
+              <span class="track-name">Farewell to a retired teacher</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:37">
+              <span class="track-num">৩৭</span>
+              <span class="track-name">Observance of Victory Day</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:38">
+              <span class="track-num">৩৮</span>
+              <span class="track-name">Nazrul&#x27;s Death Anniversary Observed</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:39">
+              <span class="track-num">৩৯</span>
+              <span class="track-name">A devastating fire, taking 30 lives</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:40">
+              <span class="track-num">৪০</span>
+              <span class="track-name">Failures in English: Different Causes</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:41">
+              <span class="track-num">৪১</span>
+              <span class="track-name">Three Killed by Road Accident at Hobigonj</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:42">
+              <span class="track-num">৪২</span>
+              <span class="track-name">Acute Price Hike in Chittagong</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:43">
+              <span class="track-num">৪৩</span>
+              <span class="track-name">Book Fair at Bangla Academy: A Carnival of Intellectuals</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:44">
+              <span class="track-num">৪৪</span>
+              <span class="track-name">HSC Results published</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:45">
+              <span class="track-num">৪৫</span>
+              <span class="track-name">A Prize Giving Ceremony Held in Canadian Pilot High</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:46">
+              <span class="track-num">৪৬</span>
+              <span class="track-name">Erosion of the Meghna</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:47">
+              <span class="track-num">৪৭</span>
+              <span class="track-name">Acute Traffic Jam in Chittagong</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:48">
+              <span class="track-num">৪৮</span>
+              <span class="track-name">The Effect of Satellite Channels</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:49">
+              <span class="track-num">৪৯</span>
+              <span class="track-name">Int&#x27;l Literacy Day Today</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:50">
+              <span class="track-num">৫০</span>
+              <span class="track-name">Holy Miladun Nabi (Sm) Observed in our madrasah</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:51">
+              <span class="track-num">৫১</span>
+              <span class="track-name">Observance of Ekushey February</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:52">
+              <span class="track-num">৫২</span>
+              <span class="track-name">Water Pollution</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:53">
+              <span class="track-num">৫৩</span>
+              <span class="track-name">Sound Pollution</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:54">
+              <span class="track-num">৫৪</span>
+              <span class="track-name">Natural Disasters in Bangladesh</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:55">
+              <span class="track-num">৫৫</span>
+              <span class="track-name">My Favorite Teacher</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:56">
+              <span class="track-num">৫৬</span>
+              <span class="track-name">Town Life and Village Life</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:57">
+              <span class="track-num">৫৭</span>
+              <span class="track-name">A School / Madrasah Library</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:58">
+              <span class="track-num">৫৮</span>
+              <span class="track-name">The Status of Women at Present and Past</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:59">
+              <span class="track-num">৫৯</span>
+              <span class="track-name">Traffic Jam</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:60">
+              <span class="track-num">৬০</span>
+              <span class="track-name">Climate Change</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:61">
+              <span class="track-num">৬১</span>
+              <span class="track-name">Uses and Abuses of Satellite TV Channels</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:62">
+              <span class="track-num">৬২</span>
+              <span class="track-name">Acid Throwing</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:63">
+              <span class="track-num">৬৩</span>
+              <span class="track-name">Air Pollution</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:64">
+              <span class="track-num">৬৪</span>
+              <span class="track-name">Our National Flag</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:65">
+              <span class="track-num">৬৫</span>
+              <span class="track-name">A Village Doctor</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:66">
+              <span class="track-num">৬৬</span>
+              <span class="track-name">A Railway Station</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:67">
+              <span class="track-num">৬৭</span>
+              <span class="track-name">Tree Plantation</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:68">
+              <span class="track-num">৬৮</span>
+              <span class="track-name">A Moonlit Night</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:69">
+              <span class="track-num">৬৯</span>
+              <span class="track-name">Early Rising</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:70">
+              <span class="track-num">৭০</span>
+              <span class="track-name">A Winter Morning</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:71">
+              <span class="track-num">৭১</span>
+              <span class="track-name">Global Warming</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:72">
+              <span class="track-num">৭২</span>
+              <span class="track-name">A Tea Stall</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:73">
+              <span class="track-num">৭৩</span>
+              <span class="track-name">A Street Hawker</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:74">
+              <span class="track-num">৭৪</span>
+              <span class="track-name">Premature (child) Marriage</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:75">
+              <span class="track-num">৭৫</span>
+              <span class="track-name">E-learning</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:76">
+              <span class="track-num">৭৬</span>
+              <span class="track-name">Physical Exercise</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:77">
+              <span class="track-num">৭৭</span>
+              <span class="track-name">My Favorite Hobby</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:78">
+              <span class="track-num">৭৮</span>
+              <span class="track-name">Your Reading Room</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:79">
+              <span class="track-num">৭৯</span>
+              <span class="track-name">My visit to a place of historical interest</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:80">
+              <span class="track-num">৮০</span>
+              <span class="track-name">A Village Fair</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:81">
+              <span class="track-num">৮১</span>
+              <span class="track-name">A Village Market</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:82">
+              <span class="track-num">৮২</span>
+              <span class="track-name">A Street Beggar</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:83">
+              <span class="track-num">৮৩</span>
+              <span class="track-name">My Favorite Sportsman</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:84">
+              <span class="track-num">৮৪</span>
+              <span class="track-name">The Wonders/Inventions/Blessings/Gifts of Modern Science</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:85">
+              <span class="track-num">৮৫</span>
+              <span class="track-name">My Favorite Poet/ My Favorite Person</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:86">
+              <span class="track-num">৮৬</span>
+              <span class="track-name">Duties of Students / Students and Social Service</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:87">
+              <span class="track-num">৮৭</span>
+              <span class="track-name">The Rivers of Bangladesh</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:88">
+              <span class="track-num">৮৮</span>
+              <span class="track-name">Patriotism</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:89">
+              <span class="track-num">৮৯</span>
+              <span class="track-name">Newspapers / Benefits of Reading Newspaper</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:90">
+              <span class="track-num">৯০</span>
+              <span class="track-name">Unemployment Problem in Bangladesh</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:91">
+              <span class="track-num">৯১</span>
+              <span class="track-name">Your Childhood Memories</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:92">
+              <span class="track-num">৯২</span>
+              <span class="track-name">A Memorable Event/Day in My Life</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:93">
+              <span class="track-num">৯৩</span>
+              <span class="track-name">The Importance of Female Education</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:94">
+              <span class="track-num">৯৪</span>
+              <span class="track-name">Population Problem in Bangladesh</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:95">
+              <span class="track-num">৯৫</span>
+              <span class="track-name">The Value of Time / Proper Use of Time</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:96">
+              <span class="track-num">৯৬</span>
+              <span class="track-name">A Journey by Train</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:97">
+              <span class="track-num">৯৭</span>
+              <span class="track-name">Discipline</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:98">
+              <span class="track-num">৯৮</span>
+              <span class="track-name">A Journey by Boat</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:99">
+              <span class="track-num">৯৯</span>
+              <span class="track-name">The Season You like Best</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:100">
+              <span class="track-num">১০০</span>
+              <span class="track-name">Birds of Bangladesh</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:101">
+              <span class="track-num">১০১</span>
+              <span class="track-name">Computer/Computer and Its uses</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:102">
+              <span class="track-num">১০২</span>
+              <span class="track-name">My Aim in Life / My Future Plan / My Dream</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:103">
+              <span class="track-num">১০৩</span>
+              <span class="track-name">Natural Beauties of Bangladesh</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:104">
+              <span class="track-num">১০৪</span>
+              <span class="track-name">The Seasons of Bangladesh</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:105">
+              <span class="track-num">১০৫</span>
+              <span class="track-name">Physical Exercise</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:106">
+              <span class="track-num">১০৬</span>
+              <span class="track-name">Duties to Parents</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:107">
+              <span class="track-num">১০৭</span>
+              <span class="track-name">A Village Market</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="english-2:108">
+              <span class="track-num">১০৮</span>
+              <span class="track-name">Madrasah Board Questions</span>
+            </label>
+          </div>
+        </details>
+        <details class="track-subject reveal" data-subject="ict" data-group="common">
+          <summary>
+            <span class="track-icon"><svg class="icon" aria-hidden="true"><use href="#i-cpu"></use></svg></span>
+            <span class="track-title">
+              <strong>ICT</strong>
+              <span class="track-meta"><span data-done="ict">০</span> / ৬ অধ্যায় শেষ</span>
+            </span>
+            <span class="track-bar" role="img" aria-label="অগ্রগতি"><span class="track-fill" data-fill="ict"></span></span>
+            <span class="track-pct" data-pct="ict">০%</span>
+            <svg class="icon chev" aria-hidden="true"><use href="#i-chevron"></use></svg>
+          </summary>
+          <div class="track-list">
+            <label class="track-item">
+              <input type="checkbox" data-track="ict:1">
+              <span class="track-num">১</span>
+              <span class="track-name">তথ্য ও যোগাযোগ প্রযুক্তি : বিশ্ব ও বাংলাদেশ প্রেক্ষিত</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="ict:2">
+              <span class="track-num">২</span>
+              <span class="track-name">কমিউনিকেশন সিস্টেম ও নেটওয়ার্কিং</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="ict:3">
+              <span class="track-num">৩</span>
+              <span class="track-name">সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="ict:4">
+              <span class="track-num">৪</span>
+              <span class="track-name">ওয়েব ডিজাইন পরিচিতি এবং HTML</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="ict:5">
+              <span class="track-num">৫</span>
+              <span class="track-name">প্রোগ্রামিং ভাষা (C Programming Language)</span>
+            </label>
+            <label class="track-item">
+              <input type="checkbox" data-track="ict:6">
+              <span class="track-num">৬</span>
+              <span class="track-name">ডেটাবেজ ম্যানেজমেন্ট সিস্টেম (DBMS)</span>
+            </label>
+          </div>
+        </details>
+        </div>
+
+        <div class="site-note" style="margin-top: 22px;">
+          <svg class="icon" aria-hidden="true"><use href="#i-alert"></use></svg>
+          <div><strong>টিক শুধু এই ব্রাউজারে থাকে।</strong> ব্রাউজারের ডেটা মুছলে বা অন্য ডিভাইসে খুললে টিকগুলো দেখা যাবে না।</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="./index.html" aria-label="Mahadin Study — হোমপেজ">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 48 48" role="img" aria-hidden="true">
+                <defs>
+                  <linearGradient id="brandGradFooter" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#0f766e"/>
+                    <stop offset="1" stop-color="#0b3b45"/>
+                  </linearGradient>
+                </defs>
+                <rect width="48" height="48" rx="14" fill="url(#brandGradFooter)"/>
+                <path d="M12 30c4-2.6 8-2.6 12 0 4-2.6 8-2.6 12 0" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+                <path d="M24 30v6" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+                <circle cx="24" cy="17" r="4" fill="#f2b45c"/>
+                <path d="M24 10v2M31 13l-1.4 1.4M17 13l1.4 1.4" fill="none" stroke="#f2b45c" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <span class="brand-text"><strong>Mahadin Study</strong><small>HSC ২০২৭ · মানবিক</small></span>
+          </a>
+          <p>দ্বাদশ মানবিক বিভাগের শিক্ষার্থীদের জন্য আজকের ক্লাস, সাপ্তাহিক রুটিন, অধ্যায় ও পরীক্ষার তথ্য — সব এক জায়গায়।</p>
+        </div>
+        <div class="footer-col">
+          <h2>দ্রুত লিংক</h2>
+          <a href="./index.html">হোম</a>
+          <a href="./subjects.html">বিষয়সমূহ</a>
+          <a href="./routine.html">সাপ্তাহিক রুটিন</a>
+          <a href="./exams.html">পরীক্ষার তারিখ</a>
+          <a href="./notices.html">নোটিশ বোর্ড</a>
+          <a href="./about.html">কলেজ পরিচিতি</a>
+          <a href="./tracker.html">অধ্যায় ট্র্যাকার</a>
+          <a href="./practice.html">MCQ অনুশীলন</a>
+          <a href="./mahadin/">Mahadin</a>
+        </div>
+        <div class="footer-col">
+          <h2>কলেজ</h2>
+          <address>চুনারুঘাট সরকারি কলেজ<br>চুনারুঘাট, হবিগঞ্জ, সিলেট</address>
+          <p>EIIN <span class="footer-highlight">১২৯৪১২</span> · কলেজ কোড <span class="footer-highlight">১৮০২</span></p>
+          <p>প্রতিষ্ঠা ১৯৬৯ · সরকারিকরণ ১৯৮৬</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span data-year>২০২৬</span> Mahadin Study · HSC ২০২৭ · মানবিক বিভাগ</p>
+        <p>Made for Mahadin</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="উপরে ফিরে যান">
+    <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+  </button>
+</body>
+</html>
