@@ -3012,3 +3012,75 @@ h4 {
     margin-inline: auto;
   }
 }
+
+/* ---------- Mahadin band (home page outro) ---------- */
+.mahadin-band {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 22px 24px;
+  border-radius: 26px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+  color: inherit;
+  transition: transform 0.25s var(--ease), box-shadow 0.25s var(--ease), border-color 0.25s var(--ease);
+}
+.mahadin-band:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--border-strong);
+}
+.mahadin-band:hover .mahadin-band-arrow {
+  transform: translateX(4px);
+  color: var(--primary-strong);
+}
+.mahadin-band img {
+  width: 72px;
+  height: 72px;
+  flex: none;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top center;
+  border: 2px solid var(--surface-3);
+}
+.mahadin-band-body {
+  flex: 1;
+  min-width: 0;
+}
+.mahadin-band-body strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.16rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.mahadin-band-body span {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+.mahadin-band-arrow {
+  width: 22px;
+  height: 22px;
+  flex: none;
+  color: var(--muted);
+  transition: transform 0.25s var(--ease), color 0.25s var(--ease);
+}
+@media (max-width: 560px) {
+  .mahadin-band {
+    padding: 18px;
+    gap: 14px;
+  }
+  .mahadin-band img {
+    width: 58px;
+    height: 58px;
+  }
+  .mahadin-band-body strong {
+    font-size: 1.04rem;
+  }
+  .mahadin-band-body span {
+    font-size: 0.8rem;
+  }
+}

@@ -12,7 +12,7 @@
 | `exams.html` | HSC ২০২৭ খসড়া সময়সূচি (৬ জুন – ৭ জুলাই ২০২৭) + কাউন্টডাউন |
 | `notices.html` | ১–৮ ডিসেম্বর ২০২৬ শ্রেণি বন্ধের বিজ্ঞপ্তিসহ নোটিশ বোর্ড |
 | `about.html` | কলেজ পরিচিতি, ইতিহাস, প্রোগ্রাম ও যোগাযোগ |
-| `mahadin.html` | Mahadin-এর পরিচিতি ও যোগাযোগ |
+| `mahadin/index.html` | Mahadin-এর পরিচিতি ও যোগাযোগ — `/mahadin/` পাথে সার্ভ হয় |
 
 ## প্রযুক্তি
 
@@ -52,4 +52,4 @@ npx wrangler deploy
 
 ---
 
-Made for Mahadin · Built & managed by — Morshed
+Made for Mahadin
